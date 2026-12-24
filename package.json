@@ -24,7 +24,7 @@
   "devDependencies": {
     "@nightwatch/vrt": "^3.5.2",
     "del-cli": "^7.0.0",
-    "nightwatch": "^3.6.3",
+    "nightwatch": "^3.16.0",
     "patch-package": "^8.0.0"
   },
   "dependencies": {
